@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<configuration name="kazoo.conf"
-	description="General purpose Erlang C-node produced to better fit the Kazoo project">
+<configuration name="kazoo.conf" description="General purpose Erlang C-node produced to better fit the Kazoo project">
 	<settings>
 		<param name="listen-ip" value="0.0.0.0" />
 		<param name="listen-port" value="8031" />
@@ -12,13 +11,11 @@
 		<param name="receive-msg-preallocate" value="32768" />
 		<param name="node-worker-threads" value="5" />
 		<param name="receive-timeout" value="1" />
-		<param name="event-stream-framing" value="2" />
+		<param name="event-stream-framing" value="4" />
 
 		<param name="legacy-events" value="true" />
 		<param name="expand-headers-on-fetch" value="true" />
-
 	</settings>
 
 	<tweaks default="false"/>
-
 </configuration>

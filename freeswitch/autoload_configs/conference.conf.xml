@@ -260,7 +260,7 @@
       <param name="video-layout-bgcolor" value="#000000"/>
       <param name="video-codec-bandwidth" value="1mb"/>
       <param name="video-fps" value="15"/>
-      <param name="video-no-video-avatar" value="/etc/kazoo/images/no_video_avatar.png"/>
+      <param name="video-no-video-avatar" value="/usr/local/etc/freeswitch/images/no_video_avatar.png"/>
     </profile>
 
 

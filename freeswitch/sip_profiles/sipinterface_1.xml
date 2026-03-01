@@ -6,6 +6,7 @@
             <!-- Preformance -->
             <param name="message-threads" value="10"/>
 
+
             <!-- ACL -->
             <param name="auth-calls" value="true"/>
             <param name="apply-nat-acl" value="rfc1918.auto"/>
@@ -19,6 +20,7 @@
             <param name="channel-xml-fetch-on-nightmare-transfer" value="true"/>
             <param name="fire-transfer-events" value="true"/>
 
+
             <!-- Authentication -->
             <param name="challenge-realm" value="auto_from"/>
             <param name="multiple-registrations" value="false"/>
@@ -29,8 +31,8 @@
             <param name="inbound-reg-force-matching-username" value="true"/>
             <param name="auth-all-packets" value="false"/>
             <!--<param name="user-agent-filter" value=""/>-->
-            <!--<param name="force-register-domain" value="sip.2600hz.com"/>-->
-            <!--<param name="force-register-db-domain" value="sip.2600hz.com"/>-->
+            <!--<param name="force-register-domain" value="sip.openkazoo.com"/>-->
+            <!--<param name="force-register-db-domain" value="sip.openkazoo.com"/>-->
 
 
             <!-- Routing -->
@@ -47,9 +49,9 @@
             <param name="ext-sip-ip" value="auto"/>
             <param name="sip-port" value="11000"/>
             <!--<param name="outbound-proxy" value="127.0.0.1"/>-->
-            <!--<param name="sip-domain" value="sip.2600hz.com"/>-->
-            <!--<param name="contact-user" value="sip.2600hz.com"/>-->
-            <param name="user-agent-string" value="2600hz"/>
+            <!--<param name="sip-domain" value="sip.openkazoo.com"/>-->
+            <!--<param name="contact-user" value="sip.openkazoo.com"/>-->
+            <param name="user-agent-string" value="openkazoo"/>
             <param name="enable-100rel" value="false"/>
             <param name="max-proceeding" value="1000"/>
             <!--<param name="max-calls" value="250"/>-->
@@ -96,7 +98,7 @@
             <!-- TLS -->
             <param name="tls" value="false"/>
             <param name="tls-sip-port" value="11001"/>
-            <param name="tls-cert-dir" value="/etc/kazoo/freeswitch/certs"/>
+            <param name="tls-cert-dir" value="/usr/local/etc/freeswitch/certs"/>
             <!--<param name="tls-only" value="false"/>
             <param name="tls-bind-params" value="transport=tls"/>
             <param name="tls-version" value="tlsv1"/>
@@ -166,7 +168,7 @@
             <!--<param name="delete-subs-on-register" value="false"/>-->
             <!--<param name="manage-shared-appearance" value="true"/>-->
             <!--<param name="dbname" value="share_presence"/>-->
-            <!--<param name="presence-hosts" value=".2600hz.org"/>-->
+            <!--<param name="presence-hosts" value=".openkazoo.com"/>-->
             <!--<param name="force-subscription-expires" value="600"/>-->
             <param name="send-message-query-on-register" value="false"/>
             <!--<param name="send-presence-on-register" value="true"/> -->
@@ -195,7 +197,7 @@
             <param name="channel-xml-fetch-on-nightmare-transfer" value="true"/>
         </settings>
         <gateways>
-            <X-PRE-PROCESS cmd="include" data="/etc/freeswitch/gateways/*.xml"/>
+            <X-PRE-PROCESS cmd="include" data="/usr/local/etc/freeswitch/gateways/*.xml"/>
         </gateways>
     </profile>
 </include>
